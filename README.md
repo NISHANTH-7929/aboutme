@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 ## Hey, I'm Nishanth ⚡<br><br>CSE Student | MERN Stack Developer | Java & DSA Enthusiast<br><br>- Building modern web applications using MongoDB, Express.js, React, and Node.js  <br>- Exploring AI/ML and leveraging AI tools for app development workflows  <br>- Learning advanced Java, backend engineering, and scalable system design  <br>- Interested in open source, SaaS products, and real-world problem solving  <br><br>Currently working on:<br>- A large-scale product development project  <br>- Full Stack MERN applications  <br>- Data Structures & Algorithms  <br>- Machine Learning fundamentals
 
 
